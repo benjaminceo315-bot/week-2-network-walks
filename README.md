@@ -1,5 +1,17 @@
 # theHarvester OSINT Reconnaissance - Microsoft.com
 
+# NETWORKWALKS B084C - Week 2 PM
+
+## Footprinting & Reconnaissance Report
+
+**Student:** benjamin obi chiemego  
+**Program:** Networkwalks Cybersecurity Internship  
+**Batch:** B084C  
+**Week:** 02  
+**Module:** PM1 - Footprinting, Reconnaissance  
+**Target Domain:** `Microsoft.com`  
+**Operating System:** kali
+
 ## Disclaimer
 
 This assessment was conducted for educational and authorized security research purposes only. theHarvester performs passive reconnaissance by gathering publicly available information from search engines and OSINT data sources. No direct interaction with Microsoft systems was performed.
